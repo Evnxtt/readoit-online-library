@@ -1,0 +1,9 @@
+.Login {
+    text-align: center;
+}
+.container{
+    display: grid;
+    justify-content: center;
+    background-color: rgb(77, 121, 214);
+    
+}
